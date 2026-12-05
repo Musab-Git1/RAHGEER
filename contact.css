@@ -1,0 +1,273 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+:root {
+    --navy: #0F2A5C;
+    --blue: #2C5EAD;
+    --bright: #1591DC;
+    --sky: #4BB8F9;
+    --pale: #C5E3F5;
+    --tint: #EAF5FC;
+    --gold: #F5A623;
+}
+body { font-family: 'Poppins', Arial, sans-serif; color: var(--navy); }
+
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+
+}
+
+nav ul li a{
+    display: flex;
+    text-decoration: none;
+    color: var(--navy);
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover{
+    color: var(--sky);
+}
+nav ul li a.active{
+    color: var(--sky);
+    border-bottom: 1.5px solid var(--bright);
+}
+
+.book-btn{
+    background-color: var(--blue);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 22px;
+    font-size: 13px;
+    border-radius: 30px;
+
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    background-color: white;
+}
+
+.logo img{
+    width: 80px;
+    height: auto;
+}
+
+.contact-hero{   
+    display: flex; 
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    min-height: 300px;
+    background: linear-gradient(
+         rgba(15, 42, 92, 0.65),
+        rgba(15, 42, 92, 0.65)
+    ),url(assets/contact-hero.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 30px 20px;
+}
+
+.contact-hero-content h1{
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--bright);
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.contact-hero-content p{
+    font-size: 29px;
+    color: white;
+    font-weight: 700;
+}
+.contact-info{
+    display: flex;    
+    align-items: flex-start;
+    justify-content: center;
+    gap: 35px;
+    padding: 50px 8%;
+}
+
+
+.send-msg-form {
+    flex: 1;
+    max-width: 500px;
+    min-width: 0;
+
+    background-color: white;
+    padding: 30px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 8px 30px rgba(15, 42, 92, 0.15);
+}
+
+.send-msg-form h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+
+.send-msg-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.send-msg-form input,
+.send-msg-form textarea {
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid var(--pale);
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 13px;
+    color: var(--navy);
+
+    outline: none;
+}
+
+.send-msg-form label {
+    font-size: 10px;
+    font-weight: 600;
+    margin-top: 8px;
+    color: var(--blue);
+}
+
+.send-msg-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.send-msg-form input:focus,
+.send-msg-form textarea:focus {
+    border-color: var(--bright);
+}
+
+.in-touchbox{
+    flex: 1;
+    max-width: 450px;
+    background-color: var(--tint);
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.in-touchbox h2{
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.in-touchbox p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #526A8D;
+    margin-bottom: 8px;
+}
+
+.in-touchbox p:nth-of-type(even) {
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+
+
+.send-msg-form button {
+    margin-top: 8px;
+    padding: 13px;
+
+    border: none;
+    border-radius: 10px;
+
+    background-color: var(--blue);
+    color: white;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.send-msg-form button:hover {
+    background-color: var(--navy);
+}
+
+footer{    
+    background-color: var(--navy);
+    padding: 50px 8%;
+    color: white;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-brand img{
+    max-width: 100px;
+}
+
+.footer-brand p{
+    font-size: 12px;
+    line-height: 1.7;
+    color: var(--pale);
+    margin-top: 10px;
+}
+
+footer h3{
+    color: var(--gold);
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+.footer-links a{
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+
+}
+
+.footer-links ul,
+.footer-contact ul{
+    list-style: none;    
+}
+
+.footer-links li,
+.footer-contact li{
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.footer-links a:hover{
+    color: var(--gold);
+}
+
+.footer-closing{
+    flex-direction: row;
+    align-items: last baseline;
+    color: #666;
+    font-size: 10px;
+    font-weight: 400;
+    text-align: left;
+    margin-bottom: 20px;
+}
